@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mohammad Asadi — Computer Engineering, University of Isfahan">
+<title>Mohammad Asadi · Backend Developer · AI Explorer</title>
+<defs>
+<linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06121f"/><stop offset=".55" stop-color="#0e2c4a"/><stop offset="1" stop-color="#081a2e"/></linearGradient>
+<radialGradient id="hb1"><stop offset="0" stop-color="#2fb3c0" stop-opacity=".55"/><stop offset="1" stop-color="#2fb3c0" stop-opacity="0"/></radialGradient>
+<radialGradient id="hb2"><stop offset="0" stop-color="#3b82f6" stop-opacity=".45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<radialGradient id="hb3"><stop offset="0" stop-color="#4fd0dd" stop-opacity=".38"/><stop offset="1" stop-color="#4fd0dd" stop-opacity="0"/></radialGradient>
+<linearGradient id="hshine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="hsweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fe9f5" stop-opacity="0"/><stop offset=".5" stop-color="#7fe9f5" stop-opacity=".45"/><stop offset="1" stop-color="#7fe9f5" stop-opacity="0"/></linearGradient>
+<pattern id="hgrid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#8fd6e6" stroke-opacity=".07"/></pattern>
+<clipPath id="hcard"><rect width="1200" height="320" rx="26"/></clipPath>
+<clipPath id="hname"><text x="64" y="132" font-family="Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="1.5">MOHAMMAD ASADI</text></clipPath>
+<style>
+.b1{animation:hd1 24s ease-in-out infinite alternate}
+.b2{animation:hd2 30s ease-in-out infinite alternate}
+.b3{animation:hd1 19s ease-in-out infinite alternate;animation-delay:-6s}
+@keyframes hd1{to{transform:translate(70px,-30px)}}
+@keyframes hd2{to{transform:translate(-60px,26px)}}
+.st{animation:htw 3.6s ease-in-out infinite}
+@keyframes htw{0%,100%{opacity:.12}50%{opacity:.9}}
+.w1{animation:hwv 16s linear infinite}
+.w2{animation:hwv 23s linear infinite}
+.w3{animation:hwv 31s linear infinite}
+@keyframes hwv{to{transform:translateX(-600px)}}
+.shn{animation:hsh 5.5s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes hsh{0%{transform:translateX(-220px)}45%,100%{transform:translateX(760px)}}
+.swp{animation:hsw 9s linear infinite}
+@keyframes hsw{0%{transform:translateX(-320px)}100%{transform:translateX(1320px)}}
+.r1{animation:hsp 18s linear infinite;transform-origin:1040px 132px;transform-box:view-box}
+.r2{animation:hsp 12s linear infinite reverse;transform-origin:1040px 132px;transform-box:view-box}
+.od{animation:hsp 7s linear infinite;transform-origin:1040px 132px;transform-box:view-box}
+@keyframes hsp{to{transform:rotate(360deg)}}
+.pl{animation:hpl 2.8s ease-out infinite;transform-origin:1040px 132px;transform-box:view-box}
+@keyframes hpl{0%{transform:scale(.55);opacity:.5}100%{transform:scale(1.5);opacity:0}}
+.ul{stroke-dasharray:250;animation:hul 7s ease-in-out infinite}
+@keyframes hul{0%,100%{stroke-dashoffset:250}40%,62%{stroke-dashoffset:0}}
+.lv{animation:hlv 2s ease-in-out infinite}
+@keyframes hlv{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ul{stroke-dashoffset:0}}
+</style>
+</defs>
+<g clip-path="url(#hcard)">
+<rect width="1200" height="320" fill="url(#hbg)"/>
+<ellipse class="b1" cx="230" cy="90" rx="330" ry="200" fill="url(#hb1)"/>
+<ellipse class="b2" cx="900" cy="60" rx="300" ry="190" fill="url(#hb2)"/>
+<ellipse class="b3" cx="620" cy="270" rx="360" ry="180" fill="url(#hb3)"/>
+<rect width="1200" height="320" fill="url(#hgrid)"/>
+<g fill="#dff6ff">
+<circle class="st" cx="120" cy="46" r="1.6"/><circle class="st" cx="248" cy="30" r="1.2" style="animation-delay:.4s"/>
+<circle class="st" cx="372" cy="62" r="1.7" style="animation-delay:.9s"/><circle class="st" cx="470" cy="26" r="1.1" style="animation-delay:1.4s"/>
+<circle class="st" cx="596" cy="54" r="1.5" style="animation-delay:1.9s"/><circle class="st" cx="700" cy="24" r="1.3" style="animation-delay:.6s"/>
+<circle class="st" cx="812" cy="48" r="1.6" style="animation-delay:2.3s"/><circle class="st" cx="944" cy="30" r="1.2" style="animation-delay:1.1s"/>
+<circle class="st" cx="1064" cy="52" r="1.5" style="animation-delay:2.8s"/><circle class="st" cx="1148" cy="28" r="1.3" style="animation-delay:.2s"/>
+<circle class="st" cx="166" cy="196" r="1.2" style="animation-delay:1.7s"/><circle class="st" cx="330" cy="214" r="1.4" style="animation-delay:2.1s"/>
+<circle class="st" cx="640" cy="188" r="1.2" style="animation-delay:.8s"/><circle class="st" cx="760" cy="206" r="1.5" style="animation-delay:3s"/>
+<circle class="st" cx="1120" cy="196" r="1.3" style="animation-delay:1.3s"/><circle class="st" cx="88" cy="120" r="1.1" style="animation-delay:2.6s"/>
+</g>
+<g class="w3" opacity=".22" fill="#1b6f8c"><path d="M0 258q150-20 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0V320H0Z"/></g>
+<g class="w2" opacity=".3" fill="#175a76"><path d="M0 272q150-24 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0V320H0Z"/></g>
+<g class="w1" opacity=".45" fill="#0d3b55"><path d="M0 288q150-18 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0V320H0Z"/></g>
+<rect class="swp" x="0" y="0" width="260" height="320" fill="url(#hsweep)" opacity=".12"/>
+<text x="64" y="72" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3.4" fill="#5fd3e2">UNIVERSITY OF ISFAHAN · COMPUTER ENGINEERING</text>
+<text x="64" y="132" font-family="Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="1.5" fill="#eaf6ff">MOHAMMAD ASADI</text>
+<g clip-path="url(#hname)"><rect class="shn" x="0" y="78" width="200" height="76" fill="url(#hshine)"/></g>
+<path class="ul" d="M66 152H316" stroke="#33b9c7" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="64" y="184" font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="18" fill="#a9c9de">Backend Developer · OpenStreetMap Contributor · AI Explorer</text>
+<g font-family="Segoe UI,Roboto,Arial,sans-serif" font-size="13" font-weight="700">
+<rect x="64" y="204" width="112" height="30" rx="15" fill="#33b9c7" fill-opacity=".14" stroke="#33b9c7" stroke-opacity=".45"/><text x="120" y="224" text-anchor="middle" fill="#7fe3ef">Java · Kotlin</text>
+<rect x="188" y="204" width="126" height="30" rx="15" fill="#3b82f6" fill-opacity=".14" stroke="#3b82f6" stroke-opacity=".45"/><text x="251" y="224" text-anchor="middle" fill="#9dc4ff">Python · FastAPI</text>
+<rect x="326" y="204" width="96" height="30" rx="15" fill="#4fd0dd" fill-opacity=".12" stroke="#4fd0dd" stroke-opacity=".4"/><text x="374" y="224" text-anchor="middle" fill="#a5eef5">AI / ML</text>
+<circle class="lv" cx="446" cy="219" r="4.5" fill="#3ddc97"/><text x="460" y="224" fill="#8fb6cc" font-weight="600">open to collaboration</text>
+</g>
+<g>
+<circle class="pl" cx="1040" cy="132" r="66" fill="none" stroke="#33b9c7" stroke-width="1.5"/>
+<circle class="r1" cx="1040" cy="132" r="66" fill="none" stroke="#33b9c7" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="10 14"/>
+<circle class="r2" cx="1040" cy="132" r="46" fill="none" stroke="#7fb0ff" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="5 11"/>
+<path d="M1040 100c11 15 17 25 17 32a17 17 0 0 1-34 0c0-7 6-17 17-32z" fill="#33b9c7"/>
+<path d="M1040 146l7 7-7 7-7-7z" fill="#4fd0dd"/>
+<g class="od"><circle cx="1106" cy="132" r="5" fill="#eaf6ff"/><circle cx="1106" cy="132" r="10" fill="#33b9c7" opacity=".28"/></g>
+</g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="318.5" rx="25.5" fill="none" stroke="#8fbaff" stroke-opacity=".22" stroke-width="1.5"/>
+</svg>
