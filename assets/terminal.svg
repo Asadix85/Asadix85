@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="Terminal: whoami, stack, uimate sync">
+<title>mohammad@isfahan — live terminal</title>
+<defs>
+<linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061523"/><stop offset="1" stop-color="#0b2338"/></linearGradient>
+<clipPath id="tcard"><rect width="880" height="260" rx="18"/></clipPath>
+<clipPath id="c1"><rect x="44" y="62" height="24" width="0"><animate attributeName="width" values="0;10;20;30;40;48;58;58" keyTimes="0;.03;.05;.07;.09;.11;.125;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c2"><rect x="44" y="120" height="24" width="0"><animate attributeName="width" values="0;0;10;25;45;65;85;105;125;125" keyTimes="0;.30;.32;.34;.36;.38;.40;.42;.44;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c3"><rect x="44" y="178" height="24" width="0"><animate attributeName="width" values="0;0;14;32;52;74;96;118;140;164;164" keyTimes="0;.58;.60;.62;.64;.66;.68;.70;.72;.74;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+<style>
+.car{animation:tbl 1s steps(1) infinite}
+@keyframes tbl{0%,49%{opacity:1}50%,100%{opacity:0}}
+.spin{animation:tsp .9s linear infinite;transform-origin:56px 220px;transform-box:view-box}
+@keyframes tsp{to{transform:rotate(360deg)}}
+.still{display:none}
+@media (prefers-reduced-motion:reduce){.anim{display:none}.still{display:inline}}
+</style>
+</defs>
+<g clip-path="url(#tcard)">
+<rect width="880" height="260" fill="url(#tbg)"/>
+<rect width="880" height="40" fill="#0a1e30"/>
+<circle cx="26" cy="20" r="5.5" fill="#ff5f57"/><circle cx="46" cy="20" r="5.5" fill="#febc2e"/><circle cx="66" cy="20" r="5.5" fill="#28c840"/>
+<text x="440" y="25" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#6f92aa">mohammad@isfahan — zsh</text>
+<path d="M0 40H880" stroke="#8fbaff" stroke-opacity=".14"/>
+<g class="anim" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">
+<animate attributeName="opacity" values="1;1;0" keyTimes="0;.965;1" dur="12s" repeatCount="indefinite"/>
+<g fill="#33b9c7"><text x="24" y="80">$</text><text x="24" y="138">$</text><text x="24" y="196">$</text></g>
+<g clip-path="url(#c1)"><text x="44" y="80" fill="#eaf6ff">whoami</text></g>
+<g clip-path="url(#c2)"><text x="44" y="138" fill="#eaf6ff">cat stack.txt</text></g>
+<g clip-path="url(#c3)"><text x="44" y="196" fill="#eaf6ff">uimate sync --now</text></g>
+<text x="44" y="106" fill="#9fc4dd" opacity="0">mohammad · ce student @ university of isfahan<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.14;.17;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="44" y="164" fill="#9fc4dd" opacity="0">java · python · fastapi · openstreetmap · ai<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.45;.48;1" dur="12s" repeatCount="indefinite"/></text>
+<g class="car"><rect x="44" y="66" width="9" height="17" fill="#4fd0dd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.135;.14;1" dur="12s" repeatCount="indefinite"/><animate attributeName="x" values="44;54;64;74;84;92;102;102" keyTimes="0;.03;.05;.07;.09;.11;.125;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect></g>
+<g class="car"><rect x="44" y="124" width="9" height="17" fill="#4fd0dd" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.295;.30;.445;.45;1" dur="12s" repeatCount="indefinite"/><animate attributeName="x" values="44;44;54;69;89;109;129;149;169;169" keyTimes="0;.30;.32;.34;.36;.38;.40;.42;.44;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect></g>
+<g class="car"><rect x="44" y="182" width="9" height="17" fill="#4fd0dd" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.575;.58;.745;.75;1" dur="12s" repeatCount="indefinite"/><animate attributeName="x" values="44;44;58;76;96;118;140;162;184;208;208" keyTimes="0;.58;.60;.62;.64;.66;.68;.70;.72;.74;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></rect></g>
+<rect x="44" y="216" width="520" height="8" rx="4" fill="#12324a"/>
+<rect x="44" y="216" width="0" height="8" rx="4" fill="#33b9c7"><animate attributeName="width" values="0;0;60;150;250;340;430;520;520" keyTimes="0;.75;.78;.81;.84;.87;.90;.94;1" dur="12s" repeatCount="indefinite"/></rect>
+<g class="spin" opacity="0"><path d="M56 212a8 8 0 0 1 8 8" fill="none" stroke="#4fd0dd" stroke-width="2.4" stroke-linecap="round"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.745;.75;.94;.95;1" dur="12s" repeatCount="indefinite"/></g>
+<text x="584" y="224" fill="#3ddc97" opacity="0">✔ synced · 12 courses · 34 tasks<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.94;.96;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<g class="still" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">
+<g fill="#33b9c7"><text x="24" y="80">$</text><text x="24" y="138">$</text><text x="24" y="196">$</text></g>
+<g fill="#eaf6ff"><text x="44" y="80">whoami</text><text x="44" y="138">cat stack.txt</text><text x="44" y="196">uimate sync --now</text></g>
+<g fill="#9fc4dd"><text x="44" y="106">mohammad · ce student @ university of isfahan</text><text x="44" y="164">java · python · fastapi · openstreetmap · ai</text></g>
+<rect x="44" y="216" width="520" height="8" rx="4" fill="#33b9c7"/><text x="584" y="224" fill="#3ddc97">✔ synced · 12 courses · 34 tasks</text>
+</g>
+</g>
+<rect x=".75" y=".75" width="878.5" height="258.5" rx="17.5" fill="none" stroke="#8fbaff" stroke-opacity=".2" stroke-width="1.5"/>
+</svg>
