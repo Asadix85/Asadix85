@@ -6,9 +6,9 @@
 
 <br/>
 
-<a href="mailto:mohammad8asadi5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F2A44?style=for-the-badge&logo=gmail&logoColor=33B9C7" alt="Email" /></a>
-<a href="https://t.me/ASAADIX"><img src="https://img.shields.io/badge/TELEGRAM-0F2A44?style=for-the-badge&logo=telegram&logoColor=33B9C7" alt="Telegram" /></a>
-<a href="https://www.instagram.com/mohammad_as"><img src="https://img.shields.io/badge/INSTAGRAM-0F2A44?style=for-the-badge&logo=instagram&logoColor=33B9C7" alt="Instagram" /></a>
+<a href="mailto:mohammad8asadi5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F2A44?style=flat&labelColor=0F2A44&color=33B9C7&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://t.me/ASAADIX"><img src="https://img.shields.io/badge/TELEGRAM-0F2A44?style=flat&labelColor=0F2A44&color=229ED9&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://www.instagram.com/mohammad_asadix"><img src="https://img.shields.io/badge/INSTAGRAM-0F2A44?style=flat&labelColor=0F2A44&color=E4405F&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP-0F2A44?style=for-the-badge&logo=openstreetmap&logoColor=7BC96F" alt="OpenStreetMap" /></a>
 
 <br/><br/>
@@ -143,7 +143,8 @@ I'm always interested in interesting ideas, useful projects, and meaningful coll
 
 <div align="center">
 <a href="mailto:mohammad8asadi5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F2A44?style=for-the-badge&logo=gmail&logoColor=33B9C7" alt="Email" /></a>
-<a href="https://t.me/ASAADIX"><img src="https://img.shields.io/badge/TELEGRAM-0F2A44?style=for-the-badge&logo=telegram&logoColor=33B9C7" alt="Telegram" /></a>
+<a href="https://t.me/ASAADIX"><img src="https://img.shields.io/badge/TELEGRAM-0F2A44?style=flat&labelColor=0F2A44&color=229ED9&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://www.instagram.com/mohammad_asadix"><img src="https://img.shields.io/badge/INSTAGRAM-0F2A44?style=flat&labelColor=0F2A44&color=E4405F&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP-7BC96F?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" /></a>
 <br/><br/>
 **Build. Learn. Explore. Contribute.**
