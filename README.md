@@ -9,7 +9,7 @@
 <a href="mailto:mohammad8asadi5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F2A44?style=flat&labelColor=0F2A44&color=33B9C7&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://t.me/ASAADIX"><img src="https://img.shields.io/badge/TELEGRAM-0F2A44?style=flat&labelColor=0F2A44&color=229ED9&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://www.instagram.com/mohammad_asadix"><img src="https://img.shields.io/badge/INSTAGRAM-0F2A44?style=flat&labelColor=0F2A44&color=E4405F&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP-0F2A44?style=for-the-badge&logo=openstreetmap&logoColor=7BC96F" alt="OpenStreetMap" /></a>
+<a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP-0F2A44?style=flat&labelColor=0F2A44&color=7BC96F&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" /></a>
 
 <br/><br/>
 <img src="https://komarev.com/ghpvc/?username=Asadix85&style=flat-square&color=16A6B5&label=PROFILE+VIEWS" alt="Profile views" />
@@ -43,7 +43,7 @@ I care about building things that are practical, maintainable, and genuinely hel
 <td align="center" width="33%"><h3>☕ Hospitality</h3>Barista &amp; waiter — service, teamwork, and real-world experience.</td>
 </tr>
 </table>
-<a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/EXPLORE_MY_OPENSTREETMAP_PROFILE-7BC96F?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenStreetMap profile" /></a>
+<a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP_PROFILE-0F2A44?style=flat&labelColor=0F2A44&color=7BC96F&logo=openstreetmap&logoColor=white" alt="OpenStreetMap profile" /></a>
 </div>
 
 ---
@@ -73,7 +73,7 @@ I care about building things that are practical, maintainable, and genuinely hel
 <p>A student-focused platform bringing academic information and everyday university tasks together.</p>
 - Courses, assignments, messages, and files<br/>- Interactive campus map<br/>- Telegram Mini App and bot<br/>- Quera integration and ICS export
 <p><img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,html,css&theme=dark" height="35" alt="Python, FastAPI, SQLite, HTML and CSS" /></p>
-<a href="https://github.com/Asadix85/lms-assistant"><img src="https://img.shields.io/badge/VIEW_PROJECT-16A6B5?style=for-the-badge&logo=github&logoColor=white" alt="View UImate project" /></a>
+<a href="https://github.com/Asadix85/lms-assistant"><img src="https://img.shields.io/badge/VIEW_PROJECT-0F2A44?style=flat&labelColor=0F2A44&color=16A6B5&logo=github&logoColor=white" alt="View UImate project" /></a>
 </td>
 <td width="50%" valign="top">
 <h3>🐦 X-Twitter-Simulation-Java</h3>
@@ -81,7 +81,7 @@ I care about building things that are practical, maintainable, and genuinely hel
 <p>An object-oriented simulation of the X platform.</p>
 - Timeline and post management<br/>- Follow, like, and repost functionality<br/>- Layered domain model<br/>- Persistence separated from UI
 <p><img src="https://skillicons.dev/icons?i=java&theme=dark" height="35" alt="Java" /></p>
-<a href="https://github.com/Asadix85/X-Twitter-Simulation-Java"><img src="https://img.shields.io/badge/VIEW_PROJECT-16A6B5?style=for-the-badge&logo=github&logoColor=white" alt="View Java project" /></a>
+<a href="https://github.com/Asadix85/X-Twitter-Simulation-Java"><img src="https://img.shields.io/badge/VIEW_PROJECT-0F2A44?style=flat&labelColor=0F2A44&color=16A6B5&logo=github&logoColor=white" alt="View Java project" /></a>
 </td>
 </tr>
 <tr>
@@ -91,7 +91,7 @@ I care about building things that are practical, maintainable, and genuinely hel
 <p>A lightweight offline card game designed for playing together on one phone.</p>
 - No accounts or server required<br/>- Local multiplayer<br/>- Native Android implementation<br/>- Simple interface
 <p><img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" height="35" alt="Kotlin and Android Studio" /></p>
-<a href="https://github.com/Asadix85/Ktis-BlindCardGame"><img src="https://img.shields.io/badge/VIEW_PROJECT-16A6B5?style=for-the-badge&logo=github&logoColor=white" alt="View Ktis project" /></a>
+<a href="https://github.com/Asadix85/Ktis-BlindCardGame"><img src="https://img.shields.io/badge/VIEW_PROJECT-0F2A44?style=flat&labelColor=0F2A44&color=16A6B5&logo=github&logoColor=white" alt="View Ktis project" /></a>
 </td>
 <td width="50%" valign="top">
 <h3>⚽ sport90lsf</h3>
@@ -99,7 +99,7 @@ I care about building things that are practical, maintainable, and genuinely hel
 <p>A lightweight searchable catalog containing 500+ sports products.</p>
 - Instant client-side search<br/>- Dark and light themes<br/>- Responsive mobile interface<br/>- No backend required
 <p><img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="35" alt="HTML, CSS and JavaScript" /></p>
-<a href="https://github.com/Asadix85/sport90lsf"><img src="https://img.shields.io/badge/VIEW_PROJECT-16A6B5?style=for-the-badge&logo=github&logoColor=white" alt="View sport90lsf project" /></a>
+<a href="https://github.com/Asadix85/sport90lsf"><img src="https://img.shields.io/badge/VIEW_PROJECT-0F2A44?style=flat&labelColor=0F2A44&color=16A6B5&logo=github&logoColor=white" alt="View sport90lsf project" /></a>
 </td>
 </tr>
 </table>
@@ -142,10 +142,10 @@ I care about building things that are practical, maintainable, and genuinely hel
 I'm always interested in interesting ideas, useful projects, and meaningful collaborations. Feel free to reach out.
 
 <div align="center">
-<a href="mailto:mohammad8asadi5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F2A44?style=for-the-badge&logo=gmail&logoColor=33B9C7" alt="Email" /></a>
+<a href="mailto:mohammad8asadi5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F2A44?style=flat&labelColor=0F2A44&color=33B9C7&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://t.me/ASAADIX"><img src="https://img.shields.io/badge/TELEGRAM-0F2A44?style=flat&labelColor=0F2A44&color=229ED9&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://www.instagram.com/mohammad_asadix"><img src="https://img.shields.io/badge/INSTAGRAM-0F2A44?style=flat&labelColor=0F2A44&color=E4405F&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP-7BC96F?style=for-the-badge&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" /></a>
+<a href="https://www.openstreetmap.org/user/asadix"><img src="https://img.shields.io/badge/OPENSTREETMAP-0F2A44?style=flat&labelColor=0F2A44&color=7BC96F&logo=openstreetmap&logoColor=white" alt="OpenStreetMap" /></a>
 <br/><br/>
 **Build. Learn. Explore. Contribute.**
 <br/><br/>
